@@ -608,6 +608,19 @@ strong, b{ font-weight: 600; color: var(--text-strong); }
   color: var(--link);
   white-space: nowrap;
 }
+/* Journal honor on a paper card (collection selection, HOT paper): solid tint vs the dashed role tags */
+.honor-tag{
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--link);
+  white-space: nowrap;
+}
 .pub-authors{
   color: var(--muted-2);
   margin-bottom: 10px;
