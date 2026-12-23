@@ -245,7 +245,7 @@
           <summary>Skills — <span class="kv-gold">Agentic AI</span>, simulation stack, HPC</summary>
           <div class="card">
             <ul class="kv kv-compact">
-              <li><span class="kv-gold">Agentic AI</span><span>Multi-agent LLM systems (Claude), closed-loop experiment orchestration, agent harness engineering, structured group debate, knowledge graphs, LLM tool use &amp; MCP</span></li>
+              <li><span class="kv-gold">Agentic AI</span><span>Multi-agent LLM systems (Claude, OpenAI), closed-loop experiment orchestration, agent harness engineering, structured group debate, knowledge graphs, LLM tool use &amp; MCP</span></li>
               <li><span>Languages</span><span>Python, R, Bash, Git</span></li>
               <li><span>Key Libraries</span><span>TensorFlow, scikit-learn, XGBoost, Optuna, RDKit, Pyomo, SciPy, MDAnalysis, MatterTune</span></li>
               <li><span>Infrastructure</span><span>HPC/Slurm, GPU computing</span></li>
@@ -444,6 +444,8 @@
       <h2>Awards &amp; Honors</h2>
       <ul class="ledger">
         <li><span>ACS PMSE Emerging Professionals Scholar — 1 of 15 selected</span><span class="ledger-when">2026</span></li>
+        <li><span>JCP Emerging Investigators Special Collection (first-author paper)</span><span class="ledger-when">2026</span></li>
+        <li><span>Materials Horizons HOT Paper (co-first-author paper)</span><span class="ledger-when">2026</span></li>
         <li><span>Amyn S. Teja International Research Endowment Fund</span><span class="ledger-when">2025</span></li>
         <li><span>National Renewable Energy Laboratory Computational Allocation Award</span><span class="ledger-when">2025</span></li>
         <li><span>Center for Organic Photonics and Electronics Best Poster Award</span><span class="ledger-when">2024</span></li>
@@ -472,10 +474,17 @@
       <h2>Professional Services</h2>
       <ul class="ledger">
         <li><span>Student Leader, National Science Foundation DMREF (GT, NCSU, and NIST)</span><span class="ledger-when">2024&ndash;2026</span></li>
+        <li><span>Creator, DMREF Repository and Portfolio Website</span><span class="ledger-when">2024&ndash;2026</span></li>
         <li><span>Maintainer, Natalie Stingelin Group Website</span><span class="ledger-when">2024&ndash;2025</span></li>
         <li><span>Member, SPIE Student Chapter</span><span class="ledger-when">2024&ndash;2025</span></li>
         <li><span>Member, School of Chemical and Biomolecular Engineering Safety Council</span><span class="ledger-when">2022&ndash;2023</span></li>
         <li><span>Student Chair, Student Association</span><span class="ledger-when">2016&ndash;2017</span></li>
+      </ul>
+
+      <h3 class="ledger-head">Peer Review</h3>
+      <ul class="ledger">
+        <li><span>Chemical Engineering Science (3 manuscripts)</span><span class="ledger-when">2026</span></li>
+        <li><span>ACS Applied Bio Materials (1 manuscript)</span><span class="ledger-when">2026</span></li>
       </ul>
     </section>
     </div>
@@ -725,7 +734,7 @@
     // Scroll motion — GSAP walkthrough (scroll-scrubbed) when the CDN loaded, legacy
     // one-shot reveal otherwise. Each path only hides what it reveals itself, so a
     // failed script load can never leave content invisible.
-    const revealSelector = '.section h2, .pub, .talk, .news-list li, .ledger li, .edu-list li, .contact-coda';
+    const revealSelector = '.section h2, .pub, .talk, .news-list li, .ledger li, .ledger-head, .edu-list li, .contact-coda';
 
     // Legacy reveal — bulletproof: anything reachable always reveals, so content can never get stuck hidden.
     // Reduced-motion and JS-off show everything statically (the hidden start-state is gated to .has-reveal + no-preference).
