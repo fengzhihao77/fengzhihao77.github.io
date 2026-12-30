@@ -528,6 +528,15 @@ strong, b{ font-weight: 600; color: var(--text-strong); }
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
+/* Sub-list heading inside a ledger section (Peer Review under Professional Services) */
+.ledger-head{
+  margin: 24px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text-strong);
+}
 
 /* Awards + Services paired band; hairline marks the showcase -> record shift */
 .pair-band{
@@ -782,7 +791,7 @@ strong, b{ font-weight: 600; color: var(--text-strong); }
 @media print{
   .bottom-bar, .progress-rail, .theme-toggle{ display: none !important; }
   .hero,
-  .section h2, .pub, .talk, .news-list li, .ledger li, .edu-list li, .contact-coda{
+  .section h2, .pub, .talk, .news-list li, .ledger li, .ledger-head, .edu-list li, .contact-coda{
     opacity: 1 !important;
     visibility: visible !important;
     transform: none !important;
@@ -969,6 +978,7 @@ body::before{
   .has-reveal .talk,
   .has-reveal .news-list li,
   .has-reveal .ledger li,
+  .has-reveal .ledger-head,
   .has-reveal .edu-list li,
   .has-reveal .contact-coda{
     opacity: 0;
